@@ -1,0 +1,8 @@
+title: IT-drift og cybersikkerhet
+description: Fra undervisningen og labben på Fagskolen i Nord, Tromsø
+author: Erlend Magnussen
+lang: nb
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+studie_url: https://utdanning.no/utdanning/fagskoleninord/it-drift_og_sikkerhet
+exclude: [README.md]

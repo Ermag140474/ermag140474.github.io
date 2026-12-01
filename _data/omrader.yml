@@ -1,0 +1,12 @@
+- slug: undervisning
+  navn: Fra undervisningen
+  beskrivelse: Hva vi jobber med i fagene – Linux, Windows Server, virtualisering, sky og sikkerhet
+- slug: labben
+  navn: Labben
+  beskrivelse: Servere, nettverk og utstyret studentene bygger og drifter selv
+- slug: studentprosjekter
+  navn: Studentprosjekter
+  beskrivelse: Prosjekter og oppgaver studentene har løst
+- slug: sikkerhet
+  navn: Cybersikkerhet
+  beskrivelse: Angrep og forsvar – pentesting, herding og hendelseshåndtering

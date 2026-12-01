@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign o = site.data.omrader | where: "slug", page.omrade | first %}
+<article>
+  <p class="meta">{{ page.date | date: "%d.%m.%Y" }}{% if o %} · <a href="{{ '/' | append: o.slug | append: '/' | relative_url }}">{{ o.navn }}</a>{% endif %}{% for t in page.tags %}<span class="tag">{{ t }}</span>{% endfor %}</p>
+  <h1>{{ page.title }}</h1>
+  {{ content }}
+  <p class="back"><a href="{{ '/' | relative_url }}">← Alle innlegg</a></p>
+</article>

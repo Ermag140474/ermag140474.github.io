@@ -1,0 +1,10 @@
+<ul class="posts">
+{% for post in include.posts %}
+  <li>
+    <span class="meta">{{ post.date | date: "%d.%m.%Y" }}</span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    {% if post.tags.size > 0 %}<span class="tags">{% for t in post.tags %}<span class="tag">{{ t }}</span>{% endfor %}</span>{% endif %}
+    <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+  </li>
+{% endfor %}
+</ul>

@@ -20,4 +20,4 @@ PBS tar inkrementelle backuper (bare det som er endret siden sist) og bruker ded
 ## Testen
 Først gjør studentene en file-level restore (henter tilbake én enkelt fil fra backupen). Deretter gjenoppretter de en hel virtuell maskin, og måler hvor lang tid det tar.
 
-Det tallet gir studentene en RTO (Recovery Time Objective, hvor lang tid det tar å få systemet opp igjen). Sammen med RPO (Recovery Point Objective, hvor mye data man tåler å miste) og 3-2-1-regelen (tre kopier, to ulike medier, én utenfor huset) er det dette sjefen spør om når noe har gått galt.
+Tiden de måler, er RTO (Recovery Time Objective, hvor lang tid det tar å få systemet opp igjen). Den henger sammen med RPO (Recovery Point Objective, hvor mye data man tåler å miste) og 3-2-1-regelen (tre kopier, to ulike medier, én utenfor huset). Det er disse tallene sjefen spør etter når noe har gått galt.

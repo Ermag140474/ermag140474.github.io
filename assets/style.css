@@ -38,3 +38,6 @@ nav a{color:var(--fg)}
 .loep p{margin:.2rem 0 0;color:var(--mut);font-size:.92rem}
 .loep-aar{display:block;font:.75rem ui-monospace,monospace;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
 .neste{margin-top:2rem;padding:1rem;border:1px solid var(--line);border-radius:8px;background:var(--code)}
+.festet{border-left:3px solid var(--acc);padding:.25rem 0 .25rem 1rem;margin-bottom:2.5rem}
+.festet h2{margin:0 0 .4rem;font-size:1.2rem}
+.festet p{margin:.3rem 0;color:var(--fg)}

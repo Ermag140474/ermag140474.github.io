@@ -22,6 +22,6 @@ Deretter bygges tjenestene lag for lag, og hvert lag bygger på det forrige:
 Når alt virker, skal det sikres. Studentene reduserer angrepsflaten med hardening (å fjerne og stenge alt som ikke trengs) og må vise med målinger at tiltakene faktisk har effekt. Etterpå automatiserer de driften med PowerShell, og ansatte får tilgang til programmene sine gjennom Remote Desktop Services.
 
 ## Til slutt: ødelegg det
-Gjennom hele semesteret følger én server med. Den får navn, rettigheter og sertifikater, blir feilkonfigurert med vilje, og i siste økt blir den ofret. Studentene må gjenopprette den fra backup.
+Én av serverne bygges inn fra første uke og brukes gjennom hele semesteret. Den får navn, rettigheter og sertifikater, blir feilkonfigurert med vilje, og i siste økt blir den ofret. Studentene må gjenopprette den fra backup.
 
 En backup er ikke bevist før den er testet med restore. Den erfaringen er det mange som får først på jobb, ofte på en dårlig dag. Hos oss får studentene den i labben.

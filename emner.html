@@ -1,0 +1,23 @@
+---
+layout: default
+title: Emner
+permalink: /emner/
+---
+<h1>Emner</h1>
+<p class="lead">Studiet er på 120 studiepoeng over tre år, fordelt på ni emner. Innlegg om et tema dukker opp under temaet etter hvert som de skrives.</p>
+{% for e in site.data.emner %}
+<section class="emne">
+  <h2>{{ e.navn }} <span class="sp">{{ e.aar }} · {{ e.sp }} sp</span></h2>
+  <ul>
+  {% for t in e.tema %}
+    <li>
+      <strong>{{ t.navn }}</strong> <span class="tema-meta">{{ t.aar }} · {{ t.sp }} sp</span>{% if t.tekst %}<br>{{ t.tekst }}{% endif %}
+      {% if t.tag %}{% assign inn = site.tags[t.tag] %}{% if inn %}
+      <ul class="emne-innlegg">{% for p in inn %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+      {% endif %}{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<p class="mut">Kilde: studieplanen for kull 2026.</p>

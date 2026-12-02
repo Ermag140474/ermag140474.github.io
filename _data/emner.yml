@@ -1,0 +1,60 @@
+- navn: Realfaglige redskap
+  sp: 10
+  aar: 1. år
+  tema:
+    - {navn: Matematikk, sp: 6, aar: 1. år, tekst: "Algebra, likninger og funksjoner brukt på praktiske beregninger"}
+    - {navn: Fysikk, sp: 4, aar: 1. år, tekst: "Enheter, mekanikk og elektrisitet som grunnlag for teknisk forståelse"}
+- navn: Yrkesrettet kommunikasjon
+  sp: 10
+  aar: 1.–2. år
+  tema:
+    - {navn: Norsk, sp: 8, aar: 1.–2. år, tekst: "Presis og profesjonell skriving og formidling i arbeidslivet"}
+    - {navn: Engelsk, sp: 2, aar: 2. år, tekst: "Engelsk fagterminologi og kommunikasjon i et internasjonalt fag"}
+- navn: LØM – ledelse, økonomi og markedsføring
+  sp: 10
+  aar: 1. år
+  tema:
+    - {navn: Økonomistyring, sp: 4, aar: 1. år}
+    - {navn: Organisasjon og ledelse, sp: 3, aar: 1. år}
+    - {navn: Markedsføringsledelse, sp: 3, aar: 1. år}
+- navn: Datakommunikasjon og maskinvare
+  sp: 12
+  aar: 1. år
+  tema:
+    - {navn: Dataelektronikk, sp: 3, aar: 1. år, tekst: "Ohms lov, komponenter, kretser og tallsystemer"}
+    - {navn: Nettverkskommunikasjon 1, sp: 4, aar: 1. år, tekst: "OSI-modellen, trådløse nettverk og grunnleggende nettverk"}
+    - {navn: Maskinvare med feilsøking, sp: 5, aar: 1. år, tekst: "Serverhardware i rack, fjernadministrasjon, kabling, RAID og systematisk feilsøking", tag: maskinvare}
+- navn: Organisering og programmering
+  sp: 18
+  aar: 2. år
+  tema:
+    - {navn: Datasikkerhet og organisering (ITIL), sp: 5, aar: 2. år, tekst: "Trusselbildet, NSMs grunnprinsipper for IKT-sikkerhet og ITIL for IT-tjenestestyring"}
+    - {navn: Administrasjon og avtaler, sp: 3, aar: 2. år, tekst: "Lover, personvern og standarder"}
+    - {navn: Databaser, sp: 5, aar: 2. år, tekst: "Datamodellering og relasjonsdatabaser"}
+    - {navn: Programmering, sp: 5, aar: 2. år, tekst: "Variabler, kontrollstrukturer og egne programmer"}
+- navn: Klient/serverdrift med faglig ledelse
+  sp: 20
+  aar: 1.–2. år
+  tema:
+    - {navn: Virtualisering, sp: 4, aar: 1.–2. år, tekst: "Hypervisorer, containere, virtuelt nettverk og lagring", tag: virtualisering}
+    - {navn: Serverdrift og sikkerhet, sp: 5, aar: 2. år, tekst: "Windows Server: installasjon, roller, tjenester og hardening", tag: windows-server}
+    - {navn: Katalogtjenester, sp: 4, aar: 2. år, tekst: "Active Directory, Group Policy, sertifikater og PowerShell"}
+    - {navn: Operativsystemer, sp: 4, aar: 2. år, tekst: "Linux-servere i drift, sikring, automatisering og AI", tag: linux}
+    - {navn: Databaser for IT-drift, sp: 3, aar: 2. år, tekst: "Installasjon, konfigurasjon og drift av databaser"}
+- navn: IKT-nettverk med faglig ledelse
+  sp: 15
+  aar: 3. år
+  tema:
+    - {navn: Nettverkskommunikasjon 2, sp: 6, aar: 3. år, tekst: "IPv4 og IPv6, VLAN, inter-VLAN routing, spanning tree og EtherChannel"}
+    - {navn: Nettverkssikkerhet, sp: 6, aar: 3. år, tekst: "Sikring av switcher, rutere og nettverk"}
+    - {navn: Skytjenester og eksterne tjenester, sp: 3, aar: 3. år, tekst: "Containere, orkestrering og infrastruktur som kode", tag: sky}
+- navn: Datasikkerhet med faglig ledelse
+  sp: 15
+  aar: 3. år
+  tema:
+    - {navn: Datasikkerhet, sp: 15, aar: 3. år, tekst: "Aktuelle trusler, Cyber Kill Chain, etisk hacking og penetrasjonstesting, prosjektledelse, lover og standarder"}
+- navn: Hovedprosjekt
+  sp: 10
+  aar: 3. år
+  tema:
+    - {navn: Tverrfaglig prosjekt, sp: 10, aar: 3. år, tekst: "Et selvvalgt prosjekt som bygger på hele studiet, med rapport og presentasjon"}

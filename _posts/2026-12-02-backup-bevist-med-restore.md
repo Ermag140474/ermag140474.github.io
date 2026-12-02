@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-02 12:30:00 +0100
-title: "Backup som er bevist"
+title: "Backup som faktisk virker"
 omrade: labben
 tags: [virtualisering, backup, proxmox]
 ---

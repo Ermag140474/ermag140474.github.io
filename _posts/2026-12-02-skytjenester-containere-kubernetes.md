@@ -2,6 +2,8 @@
 layout: post
 title: "Skytjenester: containere, Kubernetes og kode som bygger infrastruktur"
 omrade: undervisning
+steg: 5
+aar: "Siste år"
 tags: [sky, docker, kubernetes, terraform]
 ---
 Siste studieår starter med et spørsmål: Hva skal et selskap drifte selv, og hva bør det leie?

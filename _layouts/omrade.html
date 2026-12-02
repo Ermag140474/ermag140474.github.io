@@ -5,6 +5,7 @@ layout: default
 <h1>{{ o.navn }}</h1>
 <p class="lead">{{ o.beskrivelse }}</p>
 {% assign innlegg = site.posts | where: "omrade", page.omrade %}
+{% if page.omrade == "undervisning" %}{% include studieloep.html %}{% assign innlegg = innlegg | where_exp: "p", "p.steg == nil" %}{% endif %}
 {% include postliste.html posts=innlegg %}
 {% if innlegg.size == 0 %}<p class="mut">Ingen innlegg ennå.</p>{% endif %}
 <p class="back"><a href="{{ '/' | relative_url }}">← Forsiden</a></p>

@@ -2,6 +2,8 @@
 layout: post
 title: "Windows Server: ett selskap, bygget fra bunnen"
 omrade: undervisning
+steg: 3
+aar: "2. år"
 tags: [windows-server, active-directory, azure, powershell]
 ---
 I andre studieår får hver student ansvaret for IT-en i et fiktivt selskap. Oppgaven er å bygge hele Windows-infrastrukturen selv, fra en tom virtuell maskin til et domene som er sikret, automatisert og tatt backup av.

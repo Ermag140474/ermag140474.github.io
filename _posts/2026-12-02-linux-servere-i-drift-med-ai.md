@@ -2,6 +2,8 @@
 layout: post
 title: "Linux: servere i drift – med en AI-assistent"
 omrade: undervisning
+steg: 4
+aar: "2. år"
 tags: [linux, ansible, nginx, ai]
 ---
 I andre studieår fyller studentene sin egen virtualiseringsplattform med Linux-servere. Det de bygger om høsten, drifter de videre om våren.

@@ -5,6 +5,9 @@ layout: default
   <h1>Vi bygger det. Vi drifter det. Så prøver vi å bryte oss inn.</h1>
   <p>Servere, nettverk og skytjenester – satt opp av studentene selv i egen lab. Her er hva vi holder på med.</p>
 </section>
+<h2 class="seksjon">Slik er studiet bygd opp</h2>
+{% include studieloep.html %}
+
 <div class="omrader">
 {% for o in site.data.omrader %}
   {% assign n = site.posts | where: "omrade", o.slug | size %}
@@ -16,5 +19,5 @@ layout: default
 {% endfor %}
 </div>
 <h2 class="seksjon">Siste nytt</h2>
-{% assign siste = site.posts | slice: 0, 10 %}
+{% assign siste = site.posts | where_exp: "p", "p.steg == nil" | slice: 0, 10 %}
 {% include postliste.html posts=siste %}

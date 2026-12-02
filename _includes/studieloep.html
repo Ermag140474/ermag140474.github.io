@@ -1,0 +1,10 @@
+{% assign fag = site.posts | where_exp: "p", "p.steg" | sort: "steg" %}
+<ol class="loep">
+{% for post in fag %}
+  <li>
+    <span class="loep-aar">{{ post.aar }}</span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <p>{{ post.excerpt | strip_html | truncate: 140 }}</p>
+  </li>
+{% endfor %}
+</ol>

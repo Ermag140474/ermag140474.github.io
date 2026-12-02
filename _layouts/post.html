@@ -5,6 +5,8 @@ layout: default
 <article>
   <p class="meta">{{ page.date | date: "%d.%m.%Y" }}{% if o %} · <a href="{{ '/' | append: o.slug | append: '/' | relative_url }}">{{ o.navn }}</a>{% endif %}{% for t in page.tags %}<span class="tag">{{ t }}</span>{% endfor %}</p>
   <h1>{{ page.title }}</h1>
+  {% if page.steg %}<p class="mut">Steg {{ page.steg }} av 5 · {{ page.aar }}</p>{% endif %}
   {{ content }}
-  <p class="back"><a href="{{ '/' | relative_url }}">← Alle innlegg</a></p>
+  {% if page.steg %}{% assign neste = page.steg | plus: 1 %}{% assign fag = site.posts | where_exp: "p", "p.steg" | sort: "steg" %}{% for f in fag %}{% if f.steg == neste %}<p class="neste">Neste steg: <a href="{{ f.url | relative_url }}">{{ f.title }} →</a></p>{% endif %}{% endfor %}{% endif %}
+  <p class="back"><a href="{{ '/' | relative_url }}">← Forsiden</a></p>
 </article>

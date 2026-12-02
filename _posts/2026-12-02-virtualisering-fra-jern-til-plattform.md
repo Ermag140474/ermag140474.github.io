@@ -2,6 +2,8 @@
 layout: post
 title: "Virtualisering: fra jern til plattform"
 omrade: undervisning
+steg: 2
+aar: "1. og 2. år"
 tags: [virtualisering, proxmox, pfsense, backup]
 ---
 Når serverne i racket er kartlagt og ryddet, gjør studentene dem om til en plattform som kan kjøre mange servere samtidig.

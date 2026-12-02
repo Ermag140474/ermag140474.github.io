@@ -2,6 +2,8 @@
 layout: post
 title: "Maskinvare: det arvede serverrommet"
 omrade: undervisning
+steg: 1
+aar: "1. år"
 tags: [maskinvare, serverrom, feilsøking]
 ---
 Det første studentene møter er et rack med servere som et tidligere kull har lagt igjen, uten dokumentasjon. Det er der studiet starter.

@@ -31,3 +31,10 @@ nav a{color:var(--fg)}
 .hero p{color:var(--mut);font-size:1.05rem;margin:.4rem 0}
 .cta{display:inline-block;margin-top:.5rem;background:var(--acc);color:var(--bg);font-weight:600;padding:.5rem 1rem;border-radius:6px}
 .cta:hover{text-decoration:none;opacity:.9}
+.loep{list-style:none;padding:0;margin:0 0 2.5rem;counter-reset:steg;border-left:2px solid var(--line)}
+.loep li{position:relative;padding:0 0 1.25rem 1.6rem;counter-increment:steg}
+.loep li::before{content:counter(steg);position:absolute;left:-.8rem;top:.1rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--acc);color:var(--bg);font:600 .8rem/1.5rem ui-monospace,monospace;text-align:center}
+.loep a{font-weight:600}
+.loep p{margin:.2rem 0 0;color:var(--mut);font-size:.92rem}
+.loep-aar{display:block;font:.75rem ui-monospace,monospace;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+.neste{margin-top:2rem;padding:1rem;border:1px solid var(--line);border-radius:8px;background:var(--code)}

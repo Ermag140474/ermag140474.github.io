@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-02 12:10:00 +0100
-title: "En AI-assistent for driftsvakta"
+title: "Lokal LLM og MCP-server for drift"
 omrade: labben
 tags: [linux, ai, mcp, python]
 ---

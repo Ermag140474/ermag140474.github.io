@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-02 12:06:00 +0100
-title: "Webserveren går live"
+title: "nginx med virtual hosts, TLS og brannmur"
 omrade: labben
 tags: [linux, nginx, tls, brannmur]
 ---

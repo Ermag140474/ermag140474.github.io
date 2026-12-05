@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Virtualisering: fra jern til plattform"
+title: "Virtualisering: Proxmox, SDN og backup"
 omrade: undervisning
 steg: 2
 aar: "1. og 2. år"

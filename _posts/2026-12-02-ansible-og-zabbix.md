@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-02 12:04:00 +0100
-title: "Én server manuelt, resten med Ansible"
+title: "Konfigurasjonsstyring med Ansible og overvåking med Zabbix"
 omrade: labben
 tags: [linux, ansible, zabbix, automatisering]
 ---

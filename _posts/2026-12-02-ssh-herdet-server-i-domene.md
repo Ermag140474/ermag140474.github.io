@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-02 12:20:00 +0100
-title: "Angrepet i loggen, og hvordan vi stenger det"
+title: "Logganalyse og SSH-herding med fail2ban"
 omrade: sikkerhet
 tags: [linux, ssh, fail2ban]
 ---

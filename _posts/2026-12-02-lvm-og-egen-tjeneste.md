@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-02 12:08:00 +0100
-title: "Full disk og en egen tjeneste – uten nedetid"
+title: "LVM-utvidelse i drift og egne systemd-tjenester"
 omrade: labben
 tags: [linux, lvm, systemd]
 ---

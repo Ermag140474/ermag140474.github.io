@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Windows Server: ett selskap, bygget fra bunnen"
+title: "Windows Server: Active Directory, GPO, PKI og hybrid sky"
 omrade: undervisning
 steg: 3
 aar: "2. år"

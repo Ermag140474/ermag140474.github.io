@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Skytjenester: containere, Kubernetes og kode som bygger infrastruktur"
+title: "Skytjenester: containere, Kubernetes og Infrastructure as Code"
 omrade: undervisning
 steg: 5
 aar: "3. år"

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Maskinvare: det arvede serverrommet"
+title: "Maskinvare: serverhardware og feilsøking"
 omrade: undervisning
 steg: 1
 aar: "1. år"

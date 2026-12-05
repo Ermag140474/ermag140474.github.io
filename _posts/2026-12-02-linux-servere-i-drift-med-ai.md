@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Linux: servere i drift – med en AI-assistent"
+title: "Linux: serverdrift, automatisering og AI"
 omrade: undervisning
 steg: 4
 aar: "2. år"

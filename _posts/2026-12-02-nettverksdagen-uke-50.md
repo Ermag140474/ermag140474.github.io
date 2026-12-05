@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-02 12:40:00 +0100
-title: "Nettverksdagen: følg kabelen"
+title: "Kabling, switch-konsoll og BMC"
 omrade: labben
 tags: [maskinvare, nettverk]
 ---

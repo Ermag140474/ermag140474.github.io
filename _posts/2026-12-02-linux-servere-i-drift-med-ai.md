@@ -19,7 +19,7 @@ Studentene jobber med både Rocky Linux og Ubuntu Server. Den første er vanlig 
 - **Webserveren går live**, med nginx, TLS-sertifikater og brannmur i to lag.
 
 ## Automatisering
-Studentene skriver Ansible-playbooks (oppskrifter som konfigurerer mange servere likt) og bruker dem til å sette opp overvåking. En jobb som tar en time for hånd, tar sekunder når den er automatisert.
+Studentene skriver Ansible-playbooks (oppskrifter som konfigurerer mange servere likt) og bruker dem til å sette opp overvåking. En jobb som tar en time manuelt, tar sekunder når den er automatisert.
 
 ## AI i driften
 Til slutt setter studentene opp en lokal språkmodell med Ollama, og kobler den til serverne gjennom MCP (Model Context Protocol, en standard for å gi en AI tilgang til verktøy). AI-en får bare de verktøyene den trenger. Prinsippet om minste privilegium gjelder for AI-agenter på samme måte som for mennesker.

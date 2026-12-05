@@ -5,12 +5,14 @@ title: "Logganalyse og SSH-herding med fail2ban"
 omrade: sikkerhet
 tags: [linux, ssh, fail2ban]
 ---
-I Linux-faget får studentene først analysere en logg fra et innbruddsforsøk mot en server. Loggen er laget for undervisningen, men angrepet er typisk: Angriperen prøver passord etter passord mot root-kontoen over SSH.
+I Linux-faget analyserer studentene først en logg fra et brute force-angrep (systematisk gjetting av passord) mot SSH på root-kontoen. Loggen er laget for undervisningen og viser et typisk angrepsmønster.
 
-Neste oppgave er å stenge den døren på sine egne servere:
+## Herding
+- **Nøkkelautentisering**: ED25519-nøkler erstatter passord. Passordinnlogging og root-innlogging deaktiveres i `sshd_config`.
+- **fail2ban**: blokkerer IP-adresser automatisk etter gjentatte feilede innlogginger. Studentene utløser en ban selv for å verifisere konfigurasjonen.
 
-- **SSH-nøkler** (ED25519) i stedet for passord. Innlogging med passord og som root slås av.
-- **fail2ban** blokkerer automatisk adresser som prøver for mange ganger. Studentene må selv utløse en blokkering for å bevise at den virker.
-- **Domene.** Linux-serveren meldes inn i Windows-domenet de bygde i Windows-faget, slik at de samme brukerne gjelder begge steder.
+## Domeneintegrasjon
+Serveren meldes inn i Active Directory fra Windows-faget, slik at brukere og grupper administreres sentralt.
 
-Før hver endring tar de et snapshot. Den som har stengt seg ute av sin egen server, glemmer ikke å gjøre det igjen.
+## Endringskontroll
+Før hver endring tas et snapshot av VM-en, slik at en feilkonfigurasjon kan rulles tilbake.

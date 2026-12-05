@@ -5,19 +5,19 @@ title: "LVM-utvidelse i drift og egne systemd-tjenester"
 omrade: labben
 tags: [linux, lvm, systemd]
 ---
-En server er i ferd med å gå tom for plass på `/var`, og driftsvakta vil ha en tjeneste som logger status ved hver oppstart. Begge deler skal fikses uten nedetid.
+`/var` på en server nærmer seg full, og driften trenger en tjeneste som logger status ved oppstart. Begge deler skal løses uten nedetid.
 
-## LVM: mer plass i drift
-Serverne er satt opp med LVM (Logical Volume Manager, et lag mellom diskene og filsystemet) helt fra installasjonen. Nå får studentene bruk for det:
+## LVM: utvidelse i drift
+Serverne er installert med LVM (Logical Volume Manager, et abstraksjonslag mellom disk og filsystem):
 
-- **PV** (physical volume): den nye virtuelle disken gjøres klar for LVM.
-- **VG** (volume group): disken legges til i volumgruppen, som da får mer ledig plass.
-- **LV** (logical volume): volumet som `/var` ligger på, utvides, og filsystemet vokser med mens serveren kjører.
+- **PV** (physical volume): ny virtuell disk initialiseres med `pvcreate`.
+- **VG** (volume group): disken legges til volumgruppen med `vgextend`.
+- **LV** (logical volume): volumet for `/var` utvides, og filsystemet utvides online.
 
-Før de rører lagringen, tar de et snapshot (et øyeblikksbilde av maskinen) i Proxmox. Regelen er å utvide volumer i drift, men aldri krympe dem.
+Før endringer tas et snapshot (øyeblikksbilde av VM-en) i Proxmox. Volumer utvides i drift, men krympes aldri online.
 
-## systemd: egen tjeneste og timer
-Studentene skriver et script som logger dato, uptime og diskbruk. Så lager de en egen systemd-unit (en konfigurasjonsfil som beskriver en tjeneste) som kjører scriptet ved oppstart, og en timer-unit (systemds svar på cron) som kjører det hver time. Etter en omstart analyserer de oppstarten med `systemd-analyze blame` og leser loggen med `journalctl`.
+## systemd: service og timer
+Studentene skriver et script som logger tidspunkt, uptime og diskbruk, og lager en egen service-unit (tjenestedefinisjon i systemd) som kjører ved oppstart og en timer-unit (systemds alternativ til cron) som kjører hver time. Oppstarten analyseres med `systemd-analyze blame`, og loggene leses med `journalctl`.
 
 ## Cockpit
-Til slutt får driftsvakta Cockpit (et webgrensesnitt for Linux-administrasjon), der de kan se tjenester, logger og disk i nettleseren.
+Cockpit (webbasert administrasjonsgrensesnitt) gir driften oversikt over tjenester, logger og lagring.

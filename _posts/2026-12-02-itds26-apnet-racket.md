@@ -5,10 +5,12 @@ title: "Kartlegging av serverrack og ESD-sikkerhet"
 omrade: labben
 tags: [maskinvare, sikkerhet]
 ---
-Studiet starter i serverrommet. Studentene overtar et rack med servere fra et tidligere kull, uten noe dokumentasjon.
+Maskinvarefaget starter med et rack med servere fra et tidligere kull, uten dokumentasjon.
 
-Før noen får røre utstyret, må alle signere en sikkerhetskvittering. Den går gjennom jordingsstropp mot ESD (statisk elektrisitet som kan ødelegge komponenter uten at du merker det), hvordan man trekker ut en server på skinnene, og hvorfor en server kan ha to strømkabler. Læreren ser signaturen før noe blir åpnet.
+## ESD og sikker arbeidspraksis
+Før utstyret håndteres, signerer studentene en sikkerhetskvittering. Den dekker ESD-vern (beskyttelse mot elektrostatisk utladning som kan skade komponenter) med jordingsstropp, uttrekk av server på skinner, og redundant strømforsyning (to PSU-er).
 
-Deretter åpnes serverne ved siden av en vanlig PC, så studentene kan sammenligne. De fyller ut komponentskjemaer, lager en oversikt over racket høydeenhet for høydeenhet, og bestemmer en navnekonvensjon som skal brukes resten av studiet.
+## Kartlegging
+Serverne åpnes og sammenlignes med en klient-PC for å vise forskjellen på enterprise- og forbrukermaskinvare. Studentene fyller ut komponentskjemaer (CPU, minne, lagring, kontrollere), lager rackdiagram per høydeenhet (U) og fastsetter en navnekonvensjon som brukes resten av studiet.
 
-Regelen er å skrive ned det du faktisk ser, ikke det du tror står der.
+Dokumentasjonen skal bygge på observasjon, ikke antakelser.

@@ -5,8 +5,13 @@ title: "Lokal LLM og MCP-server for drift"
 omrade: labben
 tags: [linux, ai, mcp, python]
 ---
-I Linux-faget skal studentene finne ut om en AI kan hjelpe driftsvakta, uten at noen data forlater huset.
+I Linux-faget undersøker studentene om en lokal språkmodell kan støtte driften, uten at data sendes til eksterne tjenester.
 
-De installerer en språkmodell lokalt med Ollama og kjører den som en vanlig tjeneste på en Linux-server. Deretter programmerer de i Python sin egen MCP-server (Model Context Protocol, en standard som gir en AI tilgang til utvalgte verktøy). Gjennom den kan AI-en svare på spørsmål om diskbruk, tjenester og logger, men bare innenfor en liste over hva den har lov til.
+## Lokal LLM
+En LLM (Large Language Model, språkmodell) installeres med Ollama og kjører som en systemd-tjeneste på en Linux-server.
 
-Den viktigste delen av oppgaven er grensetestene. Studentene prøver å få AI-en til å gjøre noe den ikke skal, og viser at sikringene holder. Til slutt skriver de en risikovurdering av hva det innebærer å la en AI røre en server.
+## MCP-server
+Studentene programmerer en MCP-server (Model Context Protocol, standard for å gi en språkmodell tilgang til verktøy) i Python. Den eksponerer et begrenset sett verktøy for diskbruk, tjenestestatus og logger, styrt av en allowlist (liste over tillatte operasjoner).
+
+## Grensetester og risikovurdering
+Studentene tester om modellen kan fås til å utføre operasjoner utenfor allowlisten, og dokumenterer at kontrollene holder. Leveransen inkluderer en risikovurdering av å gi en AI-agent tilgang til produksjonsservere, med prinsippet om minste privilegium (least privilege) som utgangspunkt.

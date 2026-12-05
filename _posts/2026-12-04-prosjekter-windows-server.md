@@ -17,4 +17,4 @@ Windows-faget har elleve arbeidskrav som bygger på hverandre gjennom hele semes
 8. **Hardening og sikkerhet.** De dokumenterer Microsoft Defender, oppdateringer og hvordan en oppdatering rulles tilbake.
 9. **PowerShell.** Studentene automatiserer driften med egne script og lærer hvordan ExecutionPolicy virker.
 10. **Remote Desktop Services.** Ansatte får tilgang til programmene sine via RDS. Studentene lærer de fem komponentene og lisensmodellen.
-11. **Feilsøking og backup.** Til slutt ofres en server, og studentene gjenoppretter den fra backup, med dokumentasjon av hvordan det så ut før og etter. De må også forklare System State og bare-metal recovery (gjenoppretting til tom maskin).
+11. **Feilsøking og backup.** En server slettes og gjenopprettes fra backup, med dokumentasjon av tilstanden før og etter. De må også forklare System State og bare-metal recovery (gjenoppretting til tom maskin).

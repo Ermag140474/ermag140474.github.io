@@ -6,20 +6,20 @@ steg: 1
 aar: "1. år"
 tags: [maskinvare, serverrom, feilsøking]
 ---
-Det første studentene møter er et rack med servere som et tidligere kull har lagt igjen, uten dokumentasjon. Det er der studiet starter.
+Faget starter med et udokumentert serverrack fra et tidligere kull.
 
 ## Kartlegg, koble, overta, feilsøk
-Faget følger samme rekkefølge som når du overtar et ukjent serverrom på jobb:
+Faget følger samme fremgangsmåte som ved overtakelse av et eksisterende driftsmiljø:
 
-- **Kartlegg.** Studentene åpner serverne og finner ut hva som står der. De lager rackdiagram, inventarliste og kabelskjema, og bestemmer en navnekonvensjon.
-- **Koble.** De setter opp switch, kabling og VLAN (virtuelle nettverk som deler opp det fysiske nettet), og tar kontroll over fjernstyringen av serverne.
-- **Overta.** De går gjennom strøm, oppstart, BIOS/UEFI, firmware og lagring, og setter opp hardware-RAID (flere disker som sammen tåler at én feiler).
-- **Feilsøk.** Til slutt kommer feilene, og de skal løses metodisk med en logg over hva som er prøvd.
+- **Kartlegg**: komponentinventar, rackdiagram, kabelskjema og navnekonvensjon.
+- **Koble**: switch, strukturert kabling og VLAN (logisk segmentering av det fysiske nettet), samt BMC (Baseboard Management Controller, fjernadministrasjon av serveren).
+- **Overta**: strøm og redundans, oppstartsprosess, BIOS/UEFI, firmware og hardware-RAID (diskredundans styrt av en RAID-kontroller).
+- **Feilsøk**: systematisk feilsøkingsmetodikk med feilsøkingslogg.
 
-## Fysisk tilgang er total tilgang
-Studentene lærer at den som står foran serveren, eller kommer inn på styringsporten, kan gjøre hva som helst med den. Derfor er sikkerhet med helt fra første dag, også i et fag som handler om metall og kabler.
+## Fysisk sikkerhet
+Fysisk tilgang til serveren eller tilgang til BMC-grensesnittet gir full kontroll over maskinen. Fysisk og logisk tilgangskontroll er derfor en del av faget fra start.
 
-## Jernet lever videre
-Serverne studentene åpner, er de samme som de skal drifte resten av studiet. Når racket er ryddet og dokumentert, installeres virtualiseringsplattformen på nøyaktig det samme utstyret.
+## Videre bruk
+Det samme utstyret brukes som vertsmaskiner for virtualiseringsplattformen i neste fag.
 
-Faget avsluttes med en praktisk prøve. Den består av én eller flere feil som skal finnes.
+Faget avsluttes med en praktisk eksamen der studentene feilsøker innlagte feil.

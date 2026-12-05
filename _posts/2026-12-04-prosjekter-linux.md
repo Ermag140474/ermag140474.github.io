@@ -5,7 +5,7 @@ title: "Studentprosjekter i Linux"
 omrade: studentprosjekter
 tags: [linux]
 ---
-Linux-faget har ni arbeidskrav. De seks første, om høsten, bygger grunninfrastrukturen. De tre siste, om våren, bygger videre på den. Serverne står urørt gjennom jula, akkurat som i virkeligheten.
+Linux-faget har ni arbeidskrav. De seks første, om høsten, bygger grunninfrastrukturen. De tre siste, om våren, bygger videre på den.
 
 1. **To servere i drift.** Studentene installerer Rocky Linux og Ubuntu Server med LVM og nøkkelbasert SSH.
 2. **Logganalyse.** De går gjennom en logg fra et innbruddsforsøk og finner ut hva som skjedde.

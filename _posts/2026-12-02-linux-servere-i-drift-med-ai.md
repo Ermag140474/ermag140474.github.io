@@ -6,20 +6,20 @@ steg: 4
 aar: "2. år"
 tags: [linux, ansible, nginx, ai]
 ---
-I andre studieår fyller studentene sin egen virtualiseringsplattform med Linux-servere. Det de bygger om høsten, drifter de videre om våren.
+I andre studieår drifter studentene Linux-servere på sin egen virtualiseringsplattform. Infrastrukturen fra høstsemesteret videreføres i vårsemesteret.
 
-## To distribusjoner
-Studentene jobber med både Rocky Linux og Ubuntu Server. Den første er vanlig i bedrifter, den andre i sky og DevOps. Det betyr to pakkesystemer og to måter å gjøre ting på, akkurat som i arbeidslivet.
+## Distribusjoner
+Studentene drifter både Rocky Linux (RHEL-basert, `dnf`) og Ubuntu Server (Debian-basert, `apt`). Det gir erfaring med begge de dominerende pakkesystemene.
 
-## Fra kommandolinje til produksjon
-- **Kommandolinjen**, med brukere, grupper og rettigheter.
-- **Sikring.** SSH herdes, og serverne beskyttes mot innbruddsforsøk.
-- **Domene.** Linux-serverne meldes inn i Windows-domenet som studentene bygde i Windows-faget.
-- **Tjenester, logger og disk**, med systemd og LVM (fleksibel diskhåndtering).
-- **Webserveren går live**, med nginx, TLS-sertifikater og brannmur i to lag.
+## Grunninfrastruktur
+- **Brukere og rettigheter**: brukere, grupper og filrettigheter.
+- **Herding**: nøkkelbasert SSH og fail2ban.
+- **Domeneintegrasjon**: Linux-serverne meldes inn i Active Directory fra Windows-faget.
+- **Tjenester og lagring**: systemd, journald og LVM (Logical Volume Manager, fleksibel volumhåndtering).
+- **Webserver**: nginx med TLS og brannmur i flere lag.
 
 ## Automatisering
-Studentene skriver Ansible-playbooks (oppskrifter som konfigurerer mange servere likt) og bruker dem til å sette opp overvåking. En jobb som tar en time manuelt, tar sekunder når den er automatisert.
+Studentene skriver Ansible-playbooks (deklarativ konfigurasjon av mange servere) og bruker dem til å rulle ut Zabbix-overvåking.
 
-## AI i driften
-Til slutt setter studentene opp en lokal språkmodell med Ollama, og kobler den til serverne gjennom MCP (Model Context Protocol, en standard for å gi en AI tilgang til verktøy). AI-en får bare de verktøyene den trenger. Prinsippet om minste privilegium gjelder for AI-agenter på samme måte som for mennesker.
+## AI i drift
+En lokal LLM kjøres med Ollama og kobles til serverne gjennom en MCP-server (Model Context Protocol). Modellen får kun tilgang til nødvendige verktøy, etter prinsippet om minste privilegium.

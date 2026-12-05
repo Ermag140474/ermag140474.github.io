@@ -5,8 +5,16 @@ title: "Kabling, switch-konsoll og BMC"
 omrade: labben
 tags: [maskinvare, nettverk]
 ---
-Én av samlingene i maskinvarefaget handler om å koble racket.
+Én samling i maskinvarefaget dekker fysisk nettverk og fjernadministrasjon.
 
-Dagen starter med at studentene følger en forbindelse fra vegguttaket gjennom patchepanelet og fram til riktig port på switchen. Etterpå kobler de seg til switchen via konsoll og leser ut konfigurasjonen. Så setter de opp BMC-en på serverne (en innebygd styringskontroller som lar deg slå på, overvåke og feilsøke serveren selv når operativsystemet ikke virker).
+## Strukturert kabling
+Studentene sporer en forbindelse fra veggkontakt via patchepanel til riktig switchport, og merker kablingen etter fastsatt standard.
 
-Alt som kobles, skal merkes og dokumenteres i kabelskjema og IP-plan. Målet er at en annen skal kunne overta etter dem uten å spørre. Dagen avsluttes med en feil som må finnes, og studentene må føre logg over hvert steg i feilsøkingen.
+## Switch-konsoll
+Studentene kobler seg til switchen via konsollport og leser ut kjørende konfigurasjon.
+
+## BMC
+BMC-en (Baseboard Management Controller, innebygd kontroller for strømstyring, overvåking og fjernkonsoll uavhengig av operativsystemet) konfigureres på serverne.
+
+## Dokumentasjon og feilsøking
+Alt dokumenteres i kabelskjema og IP-plan, slik at miljøet kan overtas av andre. Samlingen avsluttes med en innlagt feil som feilsøkes og logges trinn for trinn.

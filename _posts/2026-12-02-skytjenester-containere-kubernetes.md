@@ -6,16 +6,16 @@ steg: 5
 aar: "3. år"
 tags: [sky, docker, kubernetes, terraform]
 ---
-Siste studieår starter med et spørsmål: Hva skal et selskap drifte selv, og hva bør det leie?
+Tredje studieår starter med vurderingen av hva som bør driftes on-premises (lokalt) og hva som bør kjøpes som tjeneste.
 
-## Container først
-Studentene pakker en applikasjon som container med Docker, deler den gjennom et registry (et lager for container-images) og kjører den. Det samme image-et virker likt på en bærbar PC, på en server og i skyen.
+## Containere
+Studentene pakker en applikasjon som container-image med Docker, publiserer det til et eget registry (lager for container-images) og kjører det. Imaget kjører likt på klient, server og i sky.
 
 ## Orkestrering
-Deretter flyttes appen til en Kubernetes-klynge med k3s (en lett utgave av Kubernetes), som studentene setter opp selv. Der skalerer de appen, oppdaterer den mens den kjører, og ser at klyngen starter tjenesten på nytt av seg selv når noe går galt.
+Applikasjonen flyttes til en Kubernetes-klynge med k3s (lettvektsdistribusjon av Kubernetes). Studentene skalerer, kjører rullende oppdateringer (rolling updates) og observerer self-healing (automatisk restart av feilede pods).
 
-## Infrastruktur som kode
-Med Terraform beskrives infrastrukturen i kode i stedet for å klikkes fram. Da kan oppsettet gjenskapes, gjennomgås og versjonsstyres på samme måte som et program.
+## Infrastructure as Code
+Infrastrukturen beskrives deklarativt med Terraform. Oppsettet kan dermed reproduseres, gjennomgås og versjonsstyres med Git.
 
-## On-prem eller sky?
-Til slutt skal studentene kunne forklare forskjellen på IaaS, PaaS og SaaS. De skal også kunne argumentere for når det lønner seg å drifte selv, og når det er bedre å kjøpe tjenesten. Alt dette skjer i skolens egen lab, så studentene trenger ikke kredittkort eller skykreditt.
+## Tjenestemodeller
+Studentene skal kunne forklare IaaS, PaaS og SaaS, og vurdere on-premises mot sky ut fra kostnad, kontroll og drift. All praksis foregår i skolens egen lab.
